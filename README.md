@@ -4,11 +4,12 @@
 
 | Section        | Instructor  |
 |:---------------|:------------|
-| DSCI 100 - 003 | Kenny Chiu |
-| DSCI 100 - 004 | Lasantha Premarathna |
-| DSCI 100 - 008 | Sky Sheng |
-| DSCI 100 - 009 | Lasantha Premarathna |
-| DSCI 100 - 101 | Payman Nickchi |
+| DSCI 100 - 002 | Hoi Yin Eugenia Yu |
+| DSCI 100 - 005 | Jonathan Agyeman |
+| DSCI 100 - 006 | Tiffany Timbers & Evelyn Sun |
+| DSCI 100 - 007 | Kenny Chiu |
+| DSCI 100 - 010 | Lasantha Premarathna |
+| DSCI 100 - 100 | Valentina Radic |
 
 
 ## Course Description
@@ -69,12 +70,13 @@ _Note that your TAs are students too; they may have class right before their off
 
 | Section | Position           | Name        | Email                        |
 |---------|:-------------------|:------------|:-----------------------------|
-| All     | Course Coordinator | Julia Peng  | courses[-at-]stat.ubc.ca     |
-| 003     | Instructor         | Kenny Chiu | kenny.chiu[-at-]stat.ubc.ca |
-| 004     | Instructor         | Lasantha Premarathna | wpremara[-at-]stat.ubc.ca |
-| 008     | Instructor         | Sky Sheng | sky.sheng[-at-]ubc.ca |
-| 009     | Instructor         | Lasantha Premarathna | wpremara[-at-]stat.ubc.ca |
-| 101     | Instructor         | Payman Nickchi | payman.nickchi[-at-]ubc.ca |
+| All     | Course Coordinator | Julia Peng & Kaique Barros  | dsci100coord[-at-]stat.ubc.ca |
+| 002     | Instructor         | Hoi Yin Eugenia Yu | eugenia[-at-]stat.ubc.ca |
+| 005     | Instructor         | Jonathan Agyeman | j.agyeman[-at-]stat.ubc.ca |
+| 006     | Instructor         | Tiffany Timbers & Evelyn Sun |tiffany.timbers[-at-]stat.ubc.ca & evelyn.sun[-at-]ubc.ca |
+| 007     | Instructor         | Kenny Chiu | kenny.chiu[-at-]stat.ubc.ca |
+| 010     | Instructor         | Lasantha Premarathna | wpremara[-at-]stat.ubc.ca |
+| 101     | Instructor         | Valentina Radic | vradic[-at-]eoas.ubc.ca |
 | 003     |     TA    | Rainie Fu |  |
 | 003     |     TA    | Arun Kumar|  |
 | 003     |     TA    | Fiona Fang|  |
